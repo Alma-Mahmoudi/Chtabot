@@ -1,0 +1,17 @@
+{
+  "name": "azure-chat-widget",
+  "version": "1.0.0",
+  "description": "Web Component for Azure AI Chat",
+  "main": "dist/azure-chat-widget.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "rollup -c"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "rollup": "^4.53.2"
+  }
+}
