@@ -15,7 +15,7 @@ class AzureChat extends HTMLElement {
     connectedCallback() {
         const shadowRoot = this.attachShadow({ mode: 'open' });
 
-        // NOUVELLE STRUCTURE HTML/CSS pour le bouton
+        // HTML/CSS pour le bouton
         shadowRoot.innerHTML = `
             <style>
                 /* --- Conteneur du Widget Flottant --- */
@@ -218,11 +218,10 @@ class AzureChat extends HTMLElement {
             </div>
         `;
 
-        // LOGIQUE D'INTERACTION
-        
+        // Interraction
         const chatContainer = shadowRoot.querySelector(".chat-container");
         const chatToggle = shadowRoot.querySelector(".chat-toggle");
-        const iconContainer = shadowRoot.querySelector("#toggle-icon-container"); // 🎯 Le conteneur de l'icône
+        const iconContainer = shadowRoot.querySelector("#toggle-icon-container");
         const chatTooltip = shadowRoot.querySelector(".chat-tooltip");
         const input = shadowRoot.querySelector(".chat-input");
         const button = shadowRoot.querySelector(".chat-send");
@@ -236,25 +235,24 @@ class AzureChat extends HTMLElement {
              historyContainer.scrollTop = historyContainer.scrollHeight;
         };
         
-        // --- Fonction de Bascule ---
         const toggleChat = () => {
             this.isOpen = !this.isOpen;
             if (this.isOpen) {
                 chatContainer.classList.add('is-open');
-                iconContainer.innerHTML = CLOSE_ICON; // Met l'icône 'X'
+                iconContainer.innerHTML = CLOSE_ICON; // Pour fermer le Chatbot
                 chatTooltip.style.display = 'none';
                 input.focus();
                 scrollToBottom();
             } else {
                 chatContainer.classList.remove('is-open');
-                iconContainer.innerHTML = CHAT_ICON; // Met l'icône Chatbot
+                iconContainer.innerHTML = CHAT_ICON; // L'icône Chatbot
                 chatTooltip.style.display = '';
             }
         };
 
         chatToggle.addEventListener("click", toggleChat);
 
-        // --- Logique du Bouton "Send" (CORRIGÉE et fonctionnelle) ---
+        // Bouton "Send" 
         button.addEventListener("click", async () => {
             const question = input.value.trim();
             if (!question) return;

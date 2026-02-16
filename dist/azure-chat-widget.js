@@ -248,7 +248,7 @@
                     <span id="toggle-icon-container">${CHAT_ICON}</span>
                 </button>
                 
-                <span class="chat-tooltip">Hey! Can I help you?</span>
+                <span class="chat-tooltip">Hey ! Can I help you?</span>
 
                 <div class="chat-container">
                     <div class="chat-header">

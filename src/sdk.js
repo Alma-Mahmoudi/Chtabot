@@ -38,7 +38,6 @@ export class AzureAIClient {
     } else {
         mockAnswer += "\n\nLe backend AI simulé vous confirme que l'interface est bien connectée.";
     }
-
     return mockAnswer;
   }
 }

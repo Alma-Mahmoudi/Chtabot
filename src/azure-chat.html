@@ -1,0 +1,20 @@
+<link rel="stylesheet" href="./src/azure-chat.css">
+
+<div class="widget-wrapper">
+  <button class="chat-toggle" aria-label="Open chat assistant">
+    <span id="toggle-icon-container">${CHAT_ICON}</span>
+  </button>
+
+  <span class="chat-tooltip">Hey ! Can I help you?</span>
+
+  <div class="chat-container">
+    <div class="chat-header">🤖 Azure AI Assistant</div>
+    <div class="chat-history" id="chat-history">
+      <div class="message ai">Hello! Ask me anything about our services.</div>
+    </div>
+    <div class="chat-form">
+      <input class="chat-input" placeholder="Type your question..." />
+      <button class="chat-send">Send</button>
+    </div>
+  </div>
+</div>
